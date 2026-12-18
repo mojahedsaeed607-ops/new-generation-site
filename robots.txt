@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://newgen-engineering.github.io/new-generation-site/sitemap.xml
